@@ -16,7 +16,12 @@ Current version of LM Studio is offered for your personal, non-commercial purpos
 
 ## What operating systems is LM Studio available for?
 
-LM Studio can be executed in MacOS (M1/M2/M3 Processors only), Windows and Linux (in Beta)
+LM Studio can be executed in:
+- MacOS 13.6 or higher (M1/M2/M3 Processors only)
+- Windows 
+- Linux (in Beta)
+
+Note that in Windows and Linux, it requires a [CPU with AVX2 instruction support](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions#CPUs_with_AVX2)
 
 ## What interfaces does LM Studio offer?
 
