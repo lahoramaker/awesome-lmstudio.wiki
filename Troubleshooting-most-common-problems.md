@@ -31,6 +31,10 @@ The recommended way to test the appropirate number of layers is start with a sma
 
 The brute force apprach would be setting the number of layers to 1000 and try to load the model. If it fails, you can reduce the number until it stops crashing. The main challenge with this approach is that if the model is large enough it might take a lot of time to find the nice spot until it doesn't crash.
 
+## My Windows system has all minimum requirements but I'm still unable to load models
+
+LM Studio requieres a working Visual C++ Redistributable Package to operate. Usually this is installed in your computer from previous installations but current installation might not be up to date with the latest release. You can install the latest versions from [Microsoft Learn](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022) 
+
 ## How do I setup a preset config for each of the models? I have heard about Alpaca format, ChatML, etc.
 
 LM Studio 0.2.8 adds auto-configuration for all models. You can set it up manually also on the Settings panel of the chat window.
