@@ -23,6 +23,9 @@ LM Studio can be executed in:
 
 Note that in Windows and Linux, it requires a [CPU with AVX2 instruction support](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions#CPUs_with_AVX2)
 
+## How can I install it in Linux?
+Follow these instructions to [[install lmstudio in ubuntu 22.04]].
+
 ## What interfaces does LM Studio offer?
 
 LM Studio offers a desktop interface to search, download and run large artificial intelligence models. It also can execute an API endpoint, compatible with the OpenAI specification.
